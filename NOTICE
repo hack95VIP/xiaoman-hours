@@ -1,0 +1,18 @@
+小满记工 (Xiaoman Hours)
+Copyright 2026 hack95VIP
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party software
+--------------------
+- Kyant0/AndroidLiquidGlass - io.github.kyant0:backdrop 1.0.6, io.github.kyant0:shapes 1.2.0
+  Used for the AGSL liquid-glass effect. Licensed under the Apache License 2.0.
+  https://github.com/Kyant0/AndroidLiquidGlass
+
+- AndroidX and Jetpack Compose libraries
+  Copyright The Android Open Source Project. Licensed under the Apache License 2.0.
+  https://developer.android.com/jetpack
+
+- Kotlin standard library and Kotlin Compose compiler plugin
+  Copyright JetBrains s.r.o. and Kotlin Programming Language contributors. Licensed under the Apache License 2.0.
+  https://kotlinlang.org
